@@ -106,22 +106,7 @@ A traffic monitoring project that uses computer vision and object detection to i
 
 `Python` `FastAPI` `React` `MySQL` `YOLO`
 
-### 3. Web-Based Point of Sale System
 
-A web application project focused on business operations, sales management, and inventory administration.
-
-**Main features:**
-- Sales and transaction management.
-- Product administration.
-- Inventory tracking.
-- User roles and permissions.
-- Centralized database management.
-
-**Technologies:**
-
-`C#` `SQL Server` `Web Development`
-
----
 
 ## Technical Skills
 
